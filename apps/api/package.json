@@ -1,0 +1,8 @@
+{
+  "name": "api",
+  "scripts": {
+    "dev": "uvicorn app.main:app --reload",
+    "lint": "black app && isort app",
+    "test": "pytest"
+  }
+}
